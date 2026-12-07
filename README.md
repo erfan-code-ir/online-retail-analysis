@@ -33,4 +33,4 @@ Encourage first-time customers to buy again, for example with a discount on thei
 ## How to Run
 1. Install: pip install pandas matplotlib openpyxl
 2. Put Online Retail.xlsx in the data folder
-3. Open sales_analysis.ipynb and click Run All
+3. Open sales_analysis_clean.ipynb and click Run All
